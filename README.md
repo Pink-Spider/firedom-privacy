@@ -4,6 +4,7 @@
 
 Privacy policy and support page for **Firedom (파이어덤)** (`app.firedom.firedom`),
 served via GitHub Pages at <https://pink-spider.github.io/firedom-privacy/>.
+Terms of service: <https://pink-spider.github.io/firedom-privacy/terms/>.
 
 <p>
   <a href="https://apps.apple.com/kr/app/%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%8D%A4-firedom/id6790997319"><img src="app-store-badge-ko-kr-black.svg" alt="App Store에서 다운로드" height="40" align="middle"></a>
@@ -14,6 +15,7 @@ served via GitHub Pages at <https://pink-spider.github.io/firedom-privacy/>.
 | --- | --- | --- | --- |
 | Privacy policy | `index.html` | `en/index.html` | `ja/index.html` |
 | Support | `support.html` | `en/support.html` | `ja/support.html` |
+| Terms of service | `terms/index.html` | `en/terms/index.html` | `ja/terms/index.html` |
 
 This repo is the source of truth (the app repo keeps no copy). Edit all three
 languages together.

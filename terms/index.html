@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>파이어덤 서비스 이용약관</title>
+<style>
+  :root {
+    --paper: #FBFAF8; --ink: #22201C; --soft: #6B655C;
+    --line: #E5E1DA; --accent: #C74E19;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #191713; --ink: #EDE8E0; --soft: #A39B8E;
+      --line: #35312A; --accent: #E87B45; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-size: 16px; line-height: 1.75;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 28px; line-height: 1.35; margin: 0 0 4px; }
+  .meta { color: var(--soft); font-size: 14px; margin-bottom: 36px; }
+  h2 { font-size: 19px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  strong.hard { color: var(--accent); }
+  .box {
+    border: 1px solid var(--line); border-left: 4px solid var(--accent);
+    padding: 14px 18px; margin: 20px 0; background: rgba(199, 78, 25, 0.04);
+  }
+  .foot { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
+  a { color: var(--accent); }
+</style>
+<style>
+  .langs { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 28px; font-size: 14px; }
+  .langs a, .langs span { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px;
+    text-decoration: none; color: var(--soft); }
+  .langs span { color: var(--paper); background: var(--accent); border-color: var(--accent); }
+</style>
+<script>
+// 기기 언어에 맞는 번역본으로 안내한다. 전환 메뉴에서 ?lang=ko로 오면 그대로 머문다.
+(function () {
+  try {
+    if (new URLSearchParams(location.search).get('lang')) return;
+    var lang = (navigator.language || '').toLowerCase();
+    if (lang.indexOf('en') === 0) location.replace('../en/terms/');
+    else if (lang.indexOf('ja') === 0) location.replace('../ja/terms/');
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<div class="wrap">
+  <h1>파이어덤(Firedom) 서비스 이용약관</h1>
+  <div class="meta">시행일: 2026년 12월 11일 · 운영자: 박윤구(Yungoo Park)</div>
+  <div class="langs"><span>한국어</span><a href="../en/terms/">English</a><a href="../ja/terms/">日本語</a></div>
+
+  <div class="box">
+    <strong>요약</strong> — 파이어덤은 기기 안에서만 동작하는 FIRE(경제적 자립·조기 은퇴) 시뮬레이터입니다.
+    시뮬레이션 결과는 <strong class="hard">참고용 정보이며 투자·세무·법률 자문이 아닙니다</strong>.
+    프리미엄 구독은 App Store 또는 Google Play에서 결제되며, 해지와 환불은 각 스토어의 정책을 따릅니다.
+  </div>
+
+  <h2>1. 약관의 적용</h2>
+  <p>이 약관은 박윤구(이하 "운영자")가 제공하는 파이어덤 앱(이하 "앱")의 이용 조건을 정합니다.
+  앱을 설치하거나 이용하면 이 약관에 동의한 것으로 봅니다. 개인정보 처리에 관한 사항은
+  별도의 <a href="../?lang=ko">개인정보 처리방침</a>을 따릅니다.</p>
+
+  <h2>2. 서비스의 내용</h2>
+  <p>앱은 자산·소득·지출 기록과 은퇴 시뮬레이션 기능을 제공합니다. 회원가입과 서버가 없으며,
+  입력한 데이터는 이용자의 기기에만 저장됩니다. 운영자는 앱의 기능을 추가·변경하거나
+  서비스를 중단할 수 있습니다.</p>
+
+  <h2>3. 투자 자문이 아님</h2>
+  <p>앱이 보여 주는 결과는 이용자가 입력한 값과 가정에 따른 추정치입니다. 운영자는 미래의 수익률,
+  자산 규모, 은퇴 가능 시점을 보장하지 않습니다. 투자·재무에 관한 결정은 이용자 본인의 판단과
+  책임으로 하며, 필요한 경우 전문가와 상담하시기 바랍니다.</p>
+
+  <h2>4. 프리미엄 구독</h2>
+  <ul>
+    <li><strong>결제</strong>: 구독 요금은 Apple App Store 또는 Google Play 계정으로 결제되며,
+      결제 처리는 각 스토어가 합니다. 운영자는 카드번호 등 결제 정보를 받지 않습니다.</li>
+    <li><strong>자동 갱신</strong>: 구독은 해지하지 않으면 각 기간이 끝날 때 자동으로 갱신되고,
+      갱신 요금은 스토어 계정에 청구됩니다.</li>
+    <li><strong>해지</strong>: 다음 갱신 전에 스토어의 구독 관리 화면에서 해지할 수 있습니다
+      (iOS: 설정 → Apple 계정 → 구독 / Android: Play 스토어 → 프로필 → 결제 및 구독).
+      앱을 삭제하는 것만으로는 구독이 해지되지 않습니다. 해지하더라도 이미 결제한 기간이 끝날 때까지는
+      프리미엄 기능을 이용할 수 있습니다.</li>
+    <li><strong>환불</strong>: 환불 요청은 결제한 스토어가 처리하며, 각 스토어의 환불 정책을 따릅니다.</li>
+    <li><strong>구매 복원</strong>: 기기를 바꾸거나 앱을 다시 설치한 경우, 같은 스토어 계정으로
+      구독을 복원할 수 있습니다.</li>
+    <li><strong>가격·혜택 변경</strong>: 구독 가격이나 혜택을 바꾸는 경우 스토어 정책에 따라 미리 안내합니다.</li>
+  </ul>
+  <p>관련 법령이 보장하는 청약철회 등 이용자의 권리는 이 약관으로 제한되지 않습니다.</p>
+
+  <h2>5. 데이터와 백업</h2>
+  <p>앱의 데이터는 이용자의 기기에만 저장되므로 운영자가 대신 보관하거나 복구할 수 없습니다.
+  기기 분실·고장, 앱 삭제 등으로 데이터가 사라질 수 있으니 설정의 백업 기능으로 백업 파일을
+  만들어 두시기 바랍니다. 백업 파일과 그 보호 수단의 관리는 이용자의 책임입니다.</p>
+
+  <h2>6. 이용자의 의무</h2>
+  <p>이용자는 앱을 역설계·변조·재배포하거나, 구독 결제를 우회하거나, 관련 법령을 위반하는
+  방식으로 앱을 이용해서는 안 됩니다.</p>
+
+  <h2>7. 지식재산권</h2>
+  <p>앱의 소프트웨어, 디자인, 문구에 대한 권리는 운영자에게 있습니다. 이용자에게는 개인적이고
+  비상업적인 용도로 앱을 사용할 수 있는 권한이 주어집니다. 이용자가 입력한 데이터는 이용자의 것입니다.</p>
+
+  <h2>8. 책임의 제한</h2>
+  <p>앱은 "있는 그대로" 제공됩니다. 운영자는 법령이 허용하는 범위에서 시뮬레이션 결과를 근거로 한
+  결정, 기기 내 데이터의 손실, 간접적·부수적 손해에 대해 책임을 지지 않습니다. 다만 운영자의
+  고의 또는 중대한 과실로 생긴 손해는 그렇지 않습니다.</p>
+
+  <h2>9. 약관의 변경</h2>
+  <p>약관을 바꾸는 경우 이 페이지에 개정 내용과 시행일을 게시합니다. 이용자에게 불리한 중요한
+  변경은 시행일 최소 7일 전에 이 페이지와 앱 업데이트 안내를 통해 알립니다.</p>
+
+  <h2>10. 준거법과 분쟁 해결</h2>
+  <p>이 약관은 대한민국 법률에 따릅니다. 분쟁은 민사소송법에 따른 관할 법원에서 해결합니다.
+  다만 이용자가 거주하는 국가의 강행 소비자보호 법령이 보장하는 권리는 이 조항의 영향을 받지 않습니다.</p>
+
+  <h2>11. 문의</h2>
+  <p>약관에 관한 문의는 <a href="https://github.com/Pink-Spider/firedom-privacy/issues" rel="noopener">GitHub 문의 페이지</a>
+  또는 <a href="mailto:developer.ygpark@gmail.com">developer.ygpark@gmail.com</a>으로 보내 주세요.</p>
+
+  <div class="foot">
+    본 앱의 시뮬레이션 결과는 정보 제공 목적이며 투자 자문이 아닙니다.<br>
+    Firedom Terms of Service · 박윤구(Yungoo Park) · 2026-12-11 · <a href="../?lang=ko">개인정보 처리방침</a>
+  </div>
+</div>
+</body>
+</html>
